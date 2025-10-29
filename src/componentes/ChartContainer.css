@@ -1,0 +1,49 @@
+/* src/componentes/ChartContainer.css */
+
+.chart-panel {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.chart-panel h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+.period-selector {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.period-selector button {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.2s ease-in-out;
+}
+
+.period-selector button:hover {
+    background-color: #e0e0e0;
+    border-color: #bbb;
+}
+
+.period-selector button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+    font-weight: bold;
+}
+
+.period-selector button.active:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}

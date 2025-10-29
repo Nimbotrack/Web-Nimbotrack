@@ -1,0 +1,27 @@
+/* src/componentes/DataCard.css */
+.data-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+}
+
+.data-card:hover {
+    transform: translateY(-5px);
+}
+
+.data-card-label {
+    color: #6c757d;
+    font-size: 1em;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.data-card-value {
+    color: #343a40;
+    font-size: 2.2em;
+    font-weight: 700;
+    margin: 0;
+}
